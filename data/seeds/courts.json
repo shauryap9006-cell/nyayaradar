@@ -9,9 +9,9 @@
     "lon": 77.2394,
     "establishment_code": "SC_01",
     "is_bench": false,
-    "total": 93245,
-    "civil": 55136,
-    "criminal": 38109,
+    "total": 93243,
+    "civil": 52427,
+    "criminal": 40816,
     "judge_strength": {
       "sanctioned": 34,
       "working": 32,
@@ -69,7 +69,7 @@
         "year": 2026,
         "instituted": 27584,
         "disposed": 28825,
-        "pending": 93245
+        "pending": 93243
       }
     ]
   },
@@ -83,9 +83,9 @@
     "lon": 81.8282,
     "establishment_code": "HC_ALLAHABAD",
     "is_bench": false,
-    "total": 250503,
-    "civil": 144761,
-    "criminal": 105742,
+    "total": 250496,
+    "civil": 145507,
+    "criminal": 104989,
     "judge_strength": {
       "sanctioned": 63,
       "working": 50,
@@ -143,7 +143,7 @@
         "year": 2026,
         "instituted": 68506,
         "disposed": 74123,
-        "pending": 250503
+        "pending": 250496
       }
     ]
   },
@@ -157,9 +157,9 @@
     "lon": 80.5185,
     "establishment_code": "HC_ANDHRA_PRADESH",
     "is_bench": false,
-    "total": 250976,
-    "civil": 138480,
-    "criminal": 112496,
+    "total": 250991,
+    "civil": 147396,
+    "criminal": 103595,
     "judge_strength": {
       "sanctioned": 51,
       "working": 34,
@@ -217,7 +217,7 @@
         "year": 2026,
         "instituted": 71556,
         "disposed": 74919,
-        "pending": 250976
+        "pending": 250991
       }
     ]
   },
@@ -231,9 +231,9 @@
     "lon": 72.8306,
     "establishment_code": "HC_BOMBAY",
     "is_bench": false,
-    "total": 250746,
-    "civil": 146034,
-    "criminal": 104712,
+    "total": 250751,
+    "civil": 139905,
+    "criminal": 110846,
     "judge_strength": {
       "sanctioned": 57,
       "working": 45,
@@ -291,7 +291,7 @@
         "year": 2026,
         "instituted": 61156,
         "disposed": 66293,
-        "pending": 250746
+        "pending": 250751
       }
     ]
   },
@@ -305,9 +305,9 @@
     "lon": 88.3433,
     "establishment_code": "HC_CALCUTTA",
     "is_bench": false,
-    "total": 250406,
-    "civil": 142874,
-    "criminal": 107532,
+    "total": 250425,
+    "civil": 140788,
+    "criminal": 109637,
     "judge_strength": {
       "sanctioned": 100,
       "working": 72,
@@ -365,7 +365,7 @@
         "year": 2026,
         "instituted": 81637,
         "disposed": 76412,
-        "pending": 250406
+        "pending": 250425
       }
     ]
   },
@@ -380,8 +380,8 @@
     "establishment_code": "HC_CHHATTISGARH",
     "is_bench": false,
     "total": 250299,
-    "civil": 141379,
-    "criminal": 108920,
+    "civil": 145324,
+    "criminal": 104975,
     "judge_strength": {
       "sanctioned": 52,
       "working": 38,
@@ -453,9 +453,9 @@
     "lon": 77.2407,
     "establishment_code": "HC_DELHI",
     "is_bench": false,
-    "total": 250710,
-    "civil": 141530,
-    "criminal": 109180,
+    "total": 250711,
+    "civil": 148484,
+    "criminal": 102227,
     "judge_strength": {
       "sanctioned": 116,
       "working": 70,
@@ -513,7 +513,7 @@
         "year": 2026,
         "instituted": 87420,
         "disposed": 84273,
-        "pending": 250710
+        "pending": 250711
       }
     ]
   },
@@ -527,9 +527,9 @@
     "lon": 91.7516,
     "establishment_code": "HC_GAUHATI",
     "is_bench": false,
-    "total": 250230,
-    "civil": 139897,
-    "criminal": 110333,
+    "total": 250229,
+    "civil": 141629,
+    "criminal": 108600,
     "judge_strength": {
       "sanctioned": 127,
       "working": 92,
@@ -587,7 +587,7 @@
         "year": 2026,
         "instituted": 76746,
         "disposed": 74751,
-        "pending": 250230
+        "pending": 250229
       }
     ]
   },
@@ -601,9 +601,9 @@
     "lon": 72.5298,
     "establishment_code": "HC_GUJARAT",
     "is_bench": false,
-    "total": 250650,
-    "civil": 140986,
-    "criminal": 109664,
+    "total": 250670,
+    "civil": 140528,
+    "criminal": 110142,
     "judge_strength": {
       "sanctioned": 143,
       "working": 99,
@@ -661,7 +661,7 @@
         "year": 2026,
         "instituted": 72937,
         "disposed": 76438,
-        "pending": 250650
+        "pending": 250670
       }
     ]
   },
@@ -675,9 +675,9 @@
     "lon": 77.1734,
     "establishment_code": "HC_HIMACHAL",
     "is_bench": false,
-    "total": 250477,
-    "civil": 142467,
-    "criminal": 108010,
+    "total": 250498,
+    "civil": 142613,
+    "criminal": 107885,
     "judge_strength": {
       "sanctioned": 63,
       "working": 49,
@@ -735,7 +735,7 @@
         "year": 2026,
         "instituted": 79887,
         "disposed": 77570,
-        "pending": 250477
+        "pending": 250498
       }
     ]
   },
@@ -749,9 +749,9 @@
     "lon": 74.8,
     "establishment_code": "HC_JAMMU_KASHMIR",
     "is_bench": false,
-    "total": 250598,
-    "civil": 143685,
-    "criminal": 106913,
+    "total": 250594,
+    "civil": 147620,
+    "criminal": 102974,
     "judge_strength": {
       "sanctioned": 50,
       "working": 37,
@@ -809,7 +809,7 @@
         "year": 2026,
         "instituted": 72123,
         "disposed": 72051,
-        "pending": 250598
+        "pending": 250594
       }
     ]
   },
@@ -823,9 +823,9 @@
     "lon": 85.3096,
     "establishment_code": "HC_JHARKHAND",
     "is_bench": false,
-    "total": 250475,
-    "civil": 143860,
-    "criminal": 106615,
+    "total": 250488,
+    "civil": 147790,
+    "criminal": 102698,
     "judge_strength": {
       "sanctioned": 148,
       "working": 112,
@@ -883,7 +883,7 @@
         "year": 2026,
         "instituted": 84987,
         "disposed": 79633,
-        "pending": 250475
+        "pending": 250488
       }
     ]
   },
@@ -897,9 +897,9 @@
     "lon": 77.5928,
     "establishment_code": "HC_KARNATAKA",
     "is_bench": false,
-    "total": 250356,
-    "civil": 138380,
-    "criminal": 111976,
+    "total": 250355,
+    "civil": 139815,
+    "criminal": 110540,
     "judge_strength": {
       "sanctioned": 93,
       "working": 60,
@@ -957,7 +957,7 @@
         "year": 2026,
         "instituted": 80955,
         "disposed": 79417,
-        "pending": 250356
+        "pending": 250355
       }
     ]
   },
@@ -971,9 +971,9 @@
     "lon": 76.2755,
     "establishment_code": "HC_KERALA",
     "is_bench": false,
-    "total": 250680,
-    "civil": 139714,
-    "criminal": 110966,
+    "total": 250672,
+    "civil": 149447,
+    "criminal": 101225,
     "judge_strength": {
       "sanctioned": 84,
       "working": 62,
@@ -1031,7 +1031,7 @@
         "year": 2026,
         "instituted": 62643,
         "disposed": 67842,
-        "pending": 250680
+        "pending": 250672
       }
     ]
   },
@@ -1045,9 +1045,9 @@
     "lon": 79.9404,
     "establishment_code": "HC_MADHYA_PRADESH",
     "is_bench": false,
-    "total": 250564,
-    "civil": 139183,
-    "criminal": 111381,
+    "total": 250555,
+    "civil": 138770,
+    "criminal": 111785,
     "judge_strength": {
       "sanctioned": 74,
       "working": 51,
@@ -1105,7 +1105,7 @@
         "year": 2026,
         "instituted": 70095,
         "disposed": 72128,
-        "pending": 250564
+        "pending": 250555
       }
     ]
   },
@@ -1119,9 +1119,9 @@
     "lon": 80.2872,
     "establishment_code": "HC_MADRAS",
     "is_bench": false,
-    "total": 250506,
-    "civil": 137950,
-    "criminal": 112556,
+    "total": 250524,
+    "civil": 140874,
+    "criminal": 109650,
     "judge_strength": {
       "sanctioned": 130,
       "working": 101,
@@ -1179,7 +1179,7 @@
         "year": 2026,
         "instituted": 70585,
         "disposed": 70161,
-        "pending": 250506
+        "pending": 250524
       }
     ]
   },
@@ -1193,9 +1193,9 @@
     "lon": 93.9368,
     "establishment_code": "HC_MANIPUR",
     "is_bench": false,
-    "total": 250720,
-    "civil": 147158,
-    "criminal": 103562,
+    "total": 250712,
+    "civil": 146995,
+    "criminal": 103717,
     "judge_strength": {
       "sanctioned": 62,
       "working": 46,
@@ -1253,7 +1253,7 @@
         "year": 2026,
         "instituted": 76983,
         "disposed": 74212,
-        "pending": 250720
+        "pending": 250712
       }
     ]
   },
@@ -1268,8 +1268,8 @@
     "establishment_code": "HC_MEGHALAYA",
     "is_bench": false,
     "total": 250479,
-    "civil": 149405,
-    "criminal": 101074,
+    "civil": 143205,
+    "criminal": 107274,
     "judge_strength": {
       "sanctioned": 154,
       "working": 99,
@@ -1341,9 +1341,9 @@
     "lon": 85.8828,
     "establishment_code": "HC_ORISSA",
     "is_bench": false,
-    "total": 250514,
-    "civil": 138436,
-    "criminal": 112078,
+    "total": 250501,
+    "civil": 146955,
+    "criminal": 103546,
     "judge_strength": {
       "sanctioned": 117,
       "working": 86,
@@ -1401,7 +1401,7 @@
         "year": 2026,
         "instituted": 63692,
         "disposed": 67768,
-        "pending": 250514
+        "pending": 250501
       }
     ]
   },
@@ -1415,9 +1415,9 @@
     "lon": 85.1228,
     "establishment_code": "HC_PATNA",
     "is_bench": false,
-    "total": 250535,
-    "civil": 144887,
-    "criminal": 105648,
+    "total": 250559,
+    "civil": 145250,
+    "criminal": 105309,
     "judge_strength": {
       "sanctioned": 72,
       "working": 49,
@@ -1475,7 +1475,7 @@
         "year": 2026,
         "instituted": 74397,
         "disposed": 74843,
-        "pending": 250535
+        "pending": 250559
       }
     ]
   },
@@ -1489,9 +1489,9 @@
     "lon": 76.802,
     "establishment_code": "HC_PUNJAB_HARYANA",
     "is_bench": false,
-    "total": 250653,
-    "civil": 147804,
-    "criminal": 102849,
+    "total": 250665,
+    "civil": 144223,
+    "criminal": 106442,
     "judge_strength": {
       "sanctioned": 154,
       "working": 110,
@@ -1549,7 +1549,7 @@
         "year": 2026,
         "instituted": 75073,
         "disposed": 80403,
-        "pending": 250653
+        "pending": 250665
       }
     ]
   },
@@ -1563,9 +1563,9 @@
     "lon": 73.0243,
     "establishment_code": "HC_RAJASTHAN",
     "is_bench": false,
-    "total": 250799,
-    "civil": 144279,
-    "criminal": 106520,
+    "total": 250809,
+    "civil": 141736,
+    "criminal": 109073,
     "judge_strength": {
       "sanctioned": 79,
       "working": 60,
@@ -1623,7 +1623,7 @@
         "year": 2026,
         "instituted": 74389,
         "disposed": 73348,
-        "pending": 250799
+        "pending": 250809
       }
     ]
   },
@@ -1637,9 +1637,9 @@
     "lon": 88.6065,
     "establishment_code": "HC_SIKKIM",
     "is_bench": false,
-    "total": 250444,
-    "civil": 138075,
-    "criminal": 112369,
+    "total": 250465,
+    "civil": 144830,
+    "criminal": 105635,
     "judge_strength": {
       "sanctioned": 114,
       "working": 75,
@@ -1697,7 +1697,7 @@
         "year": 2026,
         "instituted": 65566,
         "disposed": 67795,
-        "pending": 250444
+        "pending": 250465
       }
     ]
   },
@@ -1711,9 +1711,9 @@
     "lon": 78.4727,
     "establishment_code": "HC_TELANGANA",
     "is_bench": false,
-    "total": 250535,
-    "civil": 142917,
-    "criminal": 107618,
+    "total": 250527,
+    "civil": 145783,
+    "criminal": 104744,
     "judge_strength": {
       "sanctioned": 147,
       "working": 115,
@@ -1771,7 +1771,7 @@
         "year": 2026,
         "instituted": 90732,
         "disposed": 84925,
-        "pending": 250535
+        "pending": 250527
       }
     ]
   },
@@ -1785,9 +1785,9 @@
     "lon": 91.2868,
     "establishment_code": "HC_TRIPURA",
     "is_bench": false,
-    "total": 250673,
-    "civil": 149612,
-    "criminal": 101061,
+    "total": 250676,
+    "civil": 146651,
+    "criminal": 104025,
     "judge_strength": {
       "sanctioned": 71,
       "working": 44,
@@ -1845,7 +1845,7 @@
         "year": 2026,
         "instituted": 86793,
         "disposed": 82801,
-        "pending": 250673
+        "pending": 250676
       }
     ]
   },
@@ -1859,9 +1859,9 @@
     "lon": 79.4542,
     "establishment_code": "HC_UTTARAKHAND",
     "is_bench": false,
-    "total": 250257,
-    "civil": 140476,
-    "criminal": 109781,
+    "total": 250265,
+    "civil": 144377,
+    "criminal": 105888,
     "judge_strength": {
       "sanctioned": 158,
       "working": 112,
@@ -1919,7 +1919,7 @@
         "year": 2026,
         "instituted": 71359,
         "disposed": 74213,
-        "pending": 250257
+        "pending": 250265
       }
     ]
   }
